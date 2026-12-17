@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- Single-color silhouette for Android 13+ themed icons (66dp inner safe zone) -->
+
+    <!-- Pin silhouette with isometric parcel cutout using evenOdd fill -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:fillType="evenOdd"
+        android:pathData="M54,23 C42.4,23 33,32.4 33,44 C33,56.2 46.2,66.2 52.2,70.5 C53.3,71.3 54.7,71.3 55.8,70.5 C61.8,66.2 75,56.2 75,44 C75,32.4 65.6,23 54,23 Z M54,32 L64,37.6 L64,49.4 L54,55 L44,49.4 L44,37.6 Z" />
+
+    <!-- Inner parcel Y-crease ribs -->
+    <path
+        android:pathData="M44,37.8 L54,43.4 L64,37.8 M54,43.4 L54,55"
+        android:strokeColor="#FFFFFF"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"
+        android:strokeWidth="2.2" />
+
+    <!-- Curved route line beneath the pin -->
+    <path
+        android:pathData="M29,77 C39,84 48,80 54,76 C60,72 68,70 76,74"
+        android:strokeColor="#FFFFFF"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"
+        android:strokeWidth="4.4" />
+
+    <!-- Origin dot -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M29,73 A4,4 0 1,0 29,81 A4,4 0 1,0 29,73 Z" />
+
+    <!-- Destination arrowhead -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M73.5,68.8 L82.5,75.2 L72.2,79.2 Z" />
+</vector>

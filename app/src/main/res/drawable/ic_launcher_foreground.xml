@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- All artwork centered safely within the 66dp inner safe zone (21..87) -->
+
+    <!-- Bright amber curved route line sweeping under the delivery pin -->
+    <path
+        android:pathData="M29,77 C39,84 48,80 54,76 C60,72 68,70 76,74"
+        android:strokeColor="#F59E0B"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"
+        android:strokeWidth="4.4" />
+
+    <!-- Route origin dot -->
+    <path
+        android:fillColor="#F59E0B"
+        android:pathData="M29,73 A4,4 0 1,0 29,81 A4,4 0 1,0 29,73 Z" />
+
+    <!-- Route destination arrowhead -->
+    <path
+        android:fillColor="#F59E0B"
+        android:pathData="M73.5,68.8 L82.5,75.2 L72.2,79.2 Z" />
+
+    <!-- Stylized crisp white delivery location pin -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M54,23 C42.4,23 33,32.4 33,44 C33,56.2 46.2,66.2 52.2,70.5 C53.3,71.3 54.7,71.3 55.8,70.5 C61.8,66.2 75,56.2 75,44 C75,32.4 65.6,23 54,23 Z" />
+
+    <!-- Folded parcel silhouette inside the pin head: top face -->
+    <path
+        android:fillColor="#0D9488"
+        android:pathData="M54,31.5 L64.5,37.4 L54,43.3 L43.5,37.4 Z" />
+
+    <!-- Folded parcel silhouette: left face -->
+    <path
+        android:fillColor="#0F172A"
+        android:pathData="M43.5,38.9 L53.2,44.4 L53.2,55.5 L43.5,50.0 Z" />
+
+    <!-- Folded parcel silhouette: right face -->
+    <path
+        android:fillColor="#1E293B"
+        android:pathData="M64.5,38.9 L54.8,44.4 L54.8,55.5 L64.5,50.0 Z" />
+
+    <!-- Parcel packing tape seam accent on top face -->
+    <path
+        android:pathData="M48.8,34.4 L59.3,40.3"
+        android:strokeColor="#FFFFFF"
+        android:strokeLineCap="round"
+        android:strokeWidth="1.9" />
+</vector>
